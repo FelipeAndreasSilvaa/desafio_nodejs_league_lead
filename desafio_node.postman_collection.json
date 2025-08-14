@@ -1,0 +1,360 @@
+{
+	"info": {
+		"_postman_id": "46575d46-9c52-4d71-bc9b-a10c6a4a05e1",
+		"name": "desafio_node",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "34298711"
+	},
+	"item": [
+		{
+			"name": "User_Register",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Leticia\",\n  \"email\": \"leticia@exemplo.com\",\n  \"password\": \"leticia123\"\n}\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/auth/register",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"auth",
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "User_Login",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "",
+						"value": "application/json",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"email\": \"leticia@exemplo.com\",\n  \"password\": \"leticia123\"\n}\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/auth/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"auth",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Projeto",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjUsImlkIjo1LCJlbWFpbCI6ImxldGljaWFAZXhlbXBsby5jb20iLCJpYXQiOjE3NTUwMjA4MzMsImV4cCI6MTc1NTEwNzIzM30.jThw2c4NeDkgNIwogLK7ra2-V31q5ShYCD6yN79BmeI",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"title\": \"Meu Projeto Novo 2.0\",\n  \"description\": \"Descrição do projeto novo 2.0\"\n}\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/projects",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"projects"
+					],
+					"query": [
+						{
+							"key": "",
+							"value": "",
+							"disabled": true
+						},
+						{
+							"key": "",
+							"value": "",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Projeto",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjUsImlkIjo1LCJlbWFpbCI6ImxldGljaWFAZXhlbXBsby5jb20iLCJpYXQiOjE3NTUwMjA4MzMsImV4cCI6MTc1NTEwNzIzM30.jThw2c4NeDkgNIwogLK7ra2-V31q5ShYCD6yN79BmeI",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:3000/projects",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"projects"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "projeto",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjUsImlkIjo1LCJlbWFpbCI6ImxldGljaWFAZXhlbXBsby5jb20iLCJpYXQiOjE3NTUwMjA4MzMsImV4cCI6MTc1NTEwNzIzM30.jThw2c4NeDkgNIwogLK7ra2-V31q5ShYCD6yN79BmeI",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"title\": \"Meu Projeto velho projeto\",\n    \"description\": \"Descrição do projeto alterado\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/projects/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"projects",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Projeto",
+			"request": {
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjUsImlkIjo1LCJlbWFpbCI6ImxldGljaWFAZXhlbXBsby5jb20iLCJpYXQiOjE3NTUwMjA4MzMsImV4cCI6MTc1NTEwNzIzM30.jThw2c4NeDkgNIwogLK7ra2-V31q5ShYCD6yN79BmeI",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:3000/projects/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"projects",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Task",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjUsImlkIjo1LCJlbWFpbCI6ImxldGljaWFAZXhlbXBsby5jb20iLCJpYXQiOjE3NTUwMjA4MzMsImV4cCI6MTc1NTEwNzIzM30.jThw2c4NeDkgNIwogLK7ra2-V31q5ShYCD6yN79BmeI",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"title\": \"Implementar autenticação 2 vexes\",\n  \"description\": \"Adicionar JWT ao backend e frontnend\",\n  \"status\": \"pendente\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/projects/2/tasks",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"projects",
+						"2",
+						"tasks"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Task",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjUsImlkIjo1LCJlbWFpbCI6ImxldGljaWFAZXhlbXBsby5jb20iLCJpYXQiOjE3NTUwMjA4MzMsImV4cCI6MTc1NTEwNzIzM30.jThw2c4NeDkgNIwogLK7ra2-V31q5ShYCD6yN79BmeI",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "\n{\n  \"title\": \"Novo título\",\n  \"description\": \"Descrição alterada\",\n  \"status\": \"done\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:3000/tasks/2",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"tasks",
+						"2"
+					],
+					"query": [
+						{
+							"key": "",
+							"value": "",
+							"disabled": true
+						},
+						{
+							"key": "",
+							"value": "",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Task",
+			"request": {
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjUsImlkIjo1LCJlbWFpbCI6ImxldGljaWFAZXhlbXBsby5jb20iLCJpYXQiOjE3NTUwMjA4MzMsImV4cCI6MTc1NTEwNzIzM30.jThw2c4NeDkgNIwogLK7ra2-V31q5ShYCD6yN79BmeI",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:3000/tasks/2",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"tasks",
+						"2"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "github",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjUsImlkIjo1LCJlbWFpbCI6ImxldGljaWFAZXhlbXBsby5jb20iLCJpYXQiOjE3NTUwMjA4MzMsImV4cCI6MTc1NTEwNzIzM30.jThw2c4NeDkgNIwogLK7ra2-V31q5ShYCD6yN79BmeI",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:3000/projects/2/github/FelipeAndreasSilvaa",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"projects",
+						"2",
+						"github",
+						"FelipeAndreasSilvaa"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
